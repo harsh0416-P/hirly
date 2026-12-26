@@ -1,0 +1,45 @@
+﻿{
+    "Programming": [
+        "Python", "Java", "JavaScript", "TypeScript",
+        "C++", "C#", "Go", "Rust", "Scala", "R"
+    ],
+    "Databases": [
+        "SQL", "MySQL", "PostgreSQL", "MongoDB",
+        "SQLite", "Redis", "Snowflake", "DuckDB"
+    ],
+    "Data Analytics": [
+        "Excel", "Power BI", "Tableau", "Pandas",
+        "NumPy", "Matplotlib", "Seaborn", "Looker"
+    ],
+    "Machine Learning": [
+        "Machine Learning", "Deep Learning",
+        "Scikit-learn", "TensorFlow", "PyTorch",
+        "XGBoost", "Random Forest"
+    ],
+    "Generative AI": [
+        "Generative AI", "LLM", "NLP", "RAG",
+        "LangChain", "LangGraph", "OpenAI",
+        "Hugging Face", "AI Agents", "Embeddings"
+    ],
+    "Cloud": [
+        "AWS", "Azure", "GCP", "BigQuery",
+        "Amazon S3", "EC2", "Lambda"
+    ],
+    "Data Engineering": [
+        "Apache Spark", "Kafka", "Airflow",
+        "ETL", "Databricks", "dbt", "Hadoop"
+    ],
+    "DevOps and MLOps": [
+        "Docker", "Kubernetes", "Git", "GitHub",
+        "CI/CD", "Terraform", "MLflow", "Linux"
+    ],
+    "Web Development": [
+        "HTML", "CSS", "React", "Node.js",
+        "FastAPI", "Django", "Flask", "REST API"
+    ],
+    "Statistics": [
+        "Statistics", "Probability", "Regression",
+        "Hypothesis Testing", "A/B Testing",
+        "Time Series", "Forecasting"
+    ]
+}

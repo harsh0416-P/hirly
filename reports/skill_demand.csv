@@ -1,0 +1,71 @@
+skill,job_count,demand_percentage
+Python,281,16.51
+SQL,260,15.28
+Generative AI,222,13.04
+LLM,215,12.63
+Forecasting,211,12.4
+Machine Learning,138,8.11
+AI Agents,133,7.81
+JavaScript,133,7.81
+CI/CD,122,7.17
+Tableau,108,6.35
+Java,108,6.35
+AWS,106,6.23
+TypeScript,97,5.7
+Kubernetes,97,5.7
+Terraform,90,5.29
+RAG,81,4.76
+Rust,80,4.7
+Excel,77,4.52
+Linux,72,4.23
+GCP,71,4.17
+React,60,3.53
+Azure,56,3.29
+C++,55,3.23
+PostgreSQL,52,3.06
+Docker,37,2.17
+Kafka,33,1.94
+Scala,32,1.88
+Git,31,1.82
+Statistics,30,1.76
+Go,26,1.53
+Regression,22,1.29
+MySQL,20,1.18
+Airflow,20,1.18
+Looker,18,1.06
+Snowflake,18,1.06
+Databricks,16,0.94
+ETL,15,0.88
+Deep Learning,15,0.88
+PyTorch,15,0.88
+GitHub,15,0.88
+A/B Testing,14,0.82
+OpenAI,13,0.76
+Redis,12,0.71
+TensorFlow,12,0.71
+BigQuery,11,0.65
+Apache Spark,10,0.59
+NLP,9,0.53
+LangGraph,8,0.47
+HTML,8,0.47
+MongoDB,8,0.47
+Power BI,7,0.41
+CSS,7,0.41
+C#,5,0.29
+EC2,5,0.29
+dbt,5,0.29
+Pandas,5,0.29
+Scikit-learn,5,0.29
+Embeddings,5,0.29
+Hadoop,4,0.24
+LangChain,4,0.24
+NumPy,4,0.24
+Node.js,3,0.18
+REST API,3,0.18
+Time Series,2,0.12
+DuckDB,2,0.12
+Lambda,2,0.12
+SQLite,2,0.12
+XGBoost,1,0.06
+Amazon S3,1,0.06
+FastAPI,1,0.06
