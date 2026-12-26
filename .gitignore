@@ -222,7 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# RoleScope AI
+# Hirly
 .venv/
 .env
 __pycache__/
