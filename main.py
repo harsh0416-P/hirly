@@ -3,7 +3,7 @@ import numpy as np
 import requests
 
 def main():
-    print("Welcome to RoleScope AI")
+    print("Welcome to Hirly")
     print("Environment setup successful")
     print("Pandas Version:", pd.__version__)
     print("NumPy Version:", np.__version__)
