@@ -1,0 +1,44 @@
+[
+    {
+        "company": "Groww",
+        "provider": "greenhouse",
+        "board_token": "groww",
+        "enabled": true
+    },
+    {
+        "company": "InMobi",
+        "provider": "greenhouse",
+        "board_token": "inmobi",
+        "enabled": true
+    },
+    {
+        "company": "CRED",
+        "provider": "lever",
+        "board_token": "cred",
+        "enabled": true
+    },
+    {
+        "company": "Meesho",
+        "provider": "lever",
+        "board_token": "meesho",
+        "enabled": true
+    },
+    {
+        "company": "Sarvam AI",
+        "provider": "ashby",
+        "board_token": "sarvam",
+        "enabled": true
+    },
+    {
+        "company": "Composio",
+        "provider": "ashby",
+        "board_token": "composio",
+        "enabled": true
+    },
+    {
+        "company": "Atlan",
+        "provider": "ashby",
+        "board_token": "atlan",
+        "enabled": true
+    }
+]

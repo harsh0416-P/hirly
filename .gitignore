@@ -235,3 +235,6 @@ data/processed/*
 !data/processed/.gitkeep
 *.log
 .vscode/
+
+# Hirly local job market datasets
+/data/processed/india_market/
