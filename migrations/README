@@ -1,0 +1,19 @@
+Hirly database migrations
+
+Run from the repository root with the virtual environment active.
+Online commands use src.database.connection.get_engine() and prompt for
+the hirly_app password if HIRLY_DB_PASSWORD is unset.
+
+Preview SQL without connecting
+    python -m alembic upgrade head --sql
+
+Apply pending migrations and verify the current revision
+    python -m alembic upgrade head
+    python -m alembic current
+
+After changing the SQLAlchemy models, generate a new migration and review
+its upgrade and downgrade functions before applying it.
+    python -m alembic revision --autogenerate -m "Describe the change"
+
+Revision 0001 creates four empty tables. Its downgrade drops those tables
+and their data. Use a disposable database when testing downgrades.
