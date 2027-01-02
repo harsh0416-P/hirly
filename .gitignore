@@ -238,3 +238,5 @@ data/processed/*
 
 # Hirly local job market datasets
 /data/processed/india_market/
+
+/logs/
